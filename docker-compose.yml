@@ -15,7 +15,7 @@ services:
     ports:
       - "3001:3001"
     volumes:
-      - ./api-gateway-flights:/developer/api-gateway
+      - ./api-gateway-flights:/developer/nodejs/api-gateway
       - api-gateway-node-modules:/developer/nodejs/api-gateway/node_modules
     
   flights_service:
